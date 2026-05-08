@@ -1,4 +1,3 @@
-# 💫 About Me:
 I am a Computer Science Engineering student with a strong interest in building robust, logical systems and understanding how software works at a deeper level. I enjoy working close to the fundamentals—backend development, databases, APIs, and system design.<br><br>My technical interests extend beyond conventional software development into motorsports, large-scale simulations, and sustainability-driven technology, where computation meets real-world impact. I am particularly curious about how complex systems behave, whether in secure digital infrastructures, environmental models, or data-driven decision frameworks.
 
 
